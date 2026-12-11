@@ -1,0 +1,55 @@
+name: Mini app
+description: Solicitud de una mini app
+labels: ["mini-app"]
+projects: ["Henco-Global-TI/2"]
+body:
+  - type: textarea
+    id: proposito
+    attributes:
+      label: Propósito
+      description: Un solo proceso o propósito.
+    validations:
+      required: true
+  - type: textarea
+    id: usuarios
+    attributes:
+      label: Usuarios
+      description: Solo usuarios internos de Henco.
+  - type: textarea
+    id: datos
+    attributes:
+      label: Datos que usa
+  - type: dropdown
+    id: datos-confidenciales
+    attributes:
+      label: ¿Incluye datos de clientes o confidenciales?
+      description: Si es Sí, requiere aprobación del sponsor por correo, anotada en este issue, con el motivo y la fecha de retiro o de migración a Azure (ATLAS 8.3).
+      options:
+        - "No"
+        - "Sí"
+    validations:
+      required: true
+  - type: textarea
+    id: sistemas-core
+    attributes:
+      label: Sistemas core que consulta
+      description: Solo vía Henco API, con usuario de solo lectura.
+  - type: textarea
+    id: insumos-de-pago
+    attributes:
+      label: Insumos de pago
+      description: Licencia, dominio, certificado, software, servicio o dependencia de pago; cuál, costo aproximado y si se renueva. "No aplica" es válido. Si requiere alguno, lo aprueba el sponsor antes de empezar (ATLAS 6).
+  - type: textarea
+    id: aprobaciones
+    attributes:
+      label: Aprobaciones del sponsor
+      description: "Una línea por aprobación: Aprobado por {nombre} por correo el {fecha}."
+  - type: textarea
+    id: criterio-exito
+    attributes:
+      label: Criterio de éxito
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      value: "- [ ] "
